@@ -1,0 +1,67 @@
+/* Services Section */
+.services {
+	background: var(--bg);
+	border-radius: 80px;
+	padding: 91px 60px;
+	margin-bottom: 80px;
+}
+
+.services__title {
+	margin: 0 0 80px 0;
+	font-family: "Satoshi", sans-serif;
+	font-weight: 700;
+	font-size: 132px;
+	line-height: 1.02;
+	letter-spacing: -0.03em;
+	color: var(--text);
+	max-width: 835px;
+}
+
+.services__grid {
+	display: flex;
+	justify-content: space-between;
+	gap: 26px;
+}
+
+/* Responsive Design */
+@media (max-width: 1920px) {
+	.services__title {
+		font-size: clamp(3.5rem, 2rem + 3vw, 132px);
+	}
+}
+
+@media (max-width: 1400px) {
+	.services__grid {
+		flex-wrap: wrap;
+		justify-content: space-between;
+	}
+}
+
+@media (max-width: 1024px) {
+	.services__grid {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.services__service {
+		width: 100%;
+		max-width: 500px;
+		height: auto;
+		min-height: 400px;
+	}
+
+	.services__service-number {
+		margin-bottom: 40px;
+	}
+}
+
+@media (max-width: 768px) {
+	.services {
+		border-radius: 40px;
+		padding: 40px 20px;
+	}
+
+	.services__title {
+		font-size: clamp(2.5rem, 1.5rem + 3vw, 3.5rem);
+	}
+}

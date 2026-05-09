@@ -1,0 +1,47 @@
+.testimonial {
+	position: relative;
+	width: 410px;
+	height: 400px;
+	background: var(--white);
+	border-radius: 44px;
+	padding: 40px;
+	box-sizing: border-box;
+}
+
+.testimonial__text {
+	/* margin: 0 0 40px 0; */
+	font-family: "Satoshi", sans-serif;
+	font-weight: 400;
+	font-size: 23px;
+	line-height: 1.5;
+	color: #2a3347;
+}
+
+.testimonial__author {
+	position: absolute;
+	bottom: 40px;
+	right: 40px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 8px;
+}
+
+.testimonial__name {
+	font-family: "Satoshi", sans-serif;
+	font-weight: 500;
+	font-size: 25px;
+	line-height: 1.35;
+	letter-spacing: -0.025em;
+	text-align: center;
+}
+
+.testimonial__rating {
+	display: flex;
+	gap: 3px;
+}
+
+.testimonial__star {
+	font-size: 14px;
+	color: #ffc250;
+}

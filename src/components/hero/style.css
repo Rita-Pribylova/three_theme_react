@@ -1,0 +1,205 @@
+.hero {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 1800 / 1203;
+	padding: 3.7vw 3.7vw 2.4vw 4.48vw;
+	overflow: hidden;
+	display: grid;
+	grid-template-areas:
+		"capital craft"
+		"vision craft";
+	grid-template-columns: 1fr 2.54fr;
+	gap: 40px 7.5vw;
+}
+
+/* Background Shape */
+.hero__background-shape {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	z-index: -1;
+}
+
+.hero__background-shape svg {
+	fill: var(--bg);
+}
+
+/* Capital Block */
+.hero__capital {
+	grid-area: capital;
+	max-width: 378px;
+	z-index: 3;
+}
+
+.hero__capital-stats {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: clamp(0.625rem, -0.306rem + 1.45vw, 1.438rem);
+}
+
+.hero__capital-label {
+	font-weight: 500;
+	font-size: 20px;
+	line-height: 1.5;
+	letter-spacing: -0.01em;
+	color: var(--text);
+}
+
+.hero__capital-amount {
+	font-weight: 700;
+	/* font-size: 72px; */
+	font-size: clamp(2.5rem, 0.209rem + 3.58vw, 4.5rem);
+	line-height: 1.18;
+	color: var(--text);
+}
+
+.hero__capital-description {
+	font-weight: 400;
+	/* font-size: clamp(1.125rem, 0.839rem + 0.45vw, 1.375rem); */
+	font-size: clamp(0.75rem, 0.034rem + 1.12vw, 1.375rem);
+	line-height: 1.64;
+	letter-spacing: -0.03em;
+	color: var(--text);
+}
+
+/* Main Craft Block */
+.hero__craft {
+	grid-area: craft;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 40px;
+}
+
+.hero__craft-title {
+	font-weight: 700;
+	/* font-size: 153px; */
+	font-size: clamp(3.75rem, -2.907rem + 10.39vw, 5.3rem);
+	line-height: 1.25;
+	letter-spacing: -0.04em;
+	color: var(--text);
+}
+
+.hero__craft-img {
+	border-radius: 56px;
+	object-fit: cover;
+	margin-top: 35px;
+}
+
+/* Vision Block */
+.hero__vision {
+	align-self: end;
+	grid-area: vision;
+	max-width: 422px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 29px;
+	z-index: 5;
+}
+
+.hero__vision-intro {
+	font-weight: 500;
+	/* font-size: 24px; */
+	font-size: clamp(1.125rem, 0.696rem + 0.67vw, 1.5rem);
+	line-height: 1;
+	color: var(--text);
+}
+
+.hero__vision-title {
+	font-weight: 500;
+	/* font-size: 50px; */
+	font-size: clamp(1.875rem, 0.443rem + 2.23vw, 3.125rem);
+	line-height: 1.12;
+	letter-spacing: -0.02em;
+	color: var(--text);
+}
+
+/* Responsive adjustments */
+/* @media (max-width: 1920px) {
+	.hero {
+		transform: scale(0.8);
+		transform-origin: top left;
+	}
+} */
+
+/* @media (max-width: 1536px) {
+	.hero {
+		transform: scale(0.65);
+		transform-origin: top left;
+	}
+} */
+
+/* @media (max-width: 1280px) {
+	.hero {
+		transform: scale(0.5);
+		transform-origin: top left;
+	}
+} */
+
+@media (max-width: 1024px) {
+	.hero {
+		position: relative;
+		width: 100%;
+		height: auto;
+		transform: none;
+		padding: 40px 20px;
+		display: flex;
+		flex-direction: column;
+		gap: 40px;
+	}
+
+	.hero__background-shape,
+	.hero__vision-bg {
+		display: none;
+	}
+
+	.hero__capital,
+	.hero__craft,
+	.hero__vision {
+		position: static;
+		width: 100%;
+		height: auto;
+	}
+
+	.hero__craft {
+		order: 1;
+	}
+
+	.hero__capital {
+		order: 2;
+	}
+
+	.hero__vision {
+		order: 3;
+	}
+
+	.hero__craft-title {
+		position: static;
+		width: 100%;
+		font-size: 60px;
+		line-height: 1.1;
+		text-align: center;
+		margin-bottom: 30px;
+	}
+
+	.hero__craft-bg {
+		position: static;
+		width: 100%;
+		height: 300px;
+		margin-top: 20px;
+	}
+
+	.hero__capital-description {
+		width: 100%;
+		height: auto;
+	}
+
+	.hero__vision-title {
+		width: 100%;
+		font-size: 32px;
+	}
+}
